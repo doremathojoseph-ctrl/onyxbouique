@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Onyx boutique</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #f39c12;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h2 {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .products {
+            padding: 50px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .product-card h3 {
+            margin: 15px 0;
+        }
+
+        .price {
+            color: #e74c3c;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 15px;
+            background-color: #f39c12;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #d35400;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Onyx fashion</h1>
+    <nav>
+        <a href="#">Accueil</a>
+        <a href="#products">Produits</a>
+        <a href="#">Contact 
+             07 87 52 32 34  
+        </a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Découvrez ma boutique en ligne</h2>
+</section>
+
+<section class="products" id="products">
+    
+    <div class="product-card">
+        <img src="acheter site web.jpg" alt="design">
+        <h3>site web</h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="marchandise.jpg" alt="design">
+        <h3> stock </h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="web site.jpg" alt="design">
+        <h3>web site </h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+illustration
+</a>
+    </div>
+    <div class="product-card">
+        <img src="web net.jpg" alt="design">
+        <h3> site e-commerce </h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="weedi.jpg" alt="design">
+        <h3>t-shirt blanc Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="manche long blanc.jpg" alt="Produit 2">
+        <h3> chemise Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chemise Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="crop blanc.jpg" alt="Produit 3">
+        <h3>t-shirt manche long blanc Onyx</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une t-shirtOnyx de 10000 FCFAA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="crop noir.jpg" alt="Produit 3">
+        <h3>t-shirt manche long noir </h3>
+        <p class="price">15 000 FCFA</p>Onyx
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une t-shirt Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="t-shirt noir 1.jpg" alt=" t-shirt">
+        <h3>t-shirt noir Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter le t-shirt Onyx de 10000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="accesoire 1.jpg" alt="Produit 2">
+        <h3>accessoire</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter des accessoireOnyx 25000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="Stars Ring.jpg" alt="Produit 3">
+        <h3>bague Onyx</h3>
+        <p class="price">2 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une bague Onyx de 2000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="t-shirt noir.jpg" alt="Produit 1">
+        <h3>t-shirt noir Onyx </h3>
+        <p class="price">10 0O00 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter le t-shirt Onyx de 10000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="chaine.jpg" alt="Produit 2">
+        <h3>chaine Onyx</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chaineOnyx de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">        
+        <img src="weedi t-shirt noir.jpg" alt="Produit 3">
+        <h3>t-shirt Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="crop top weedi.jpg"Produit 1">
+        <h3>crop top Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un crop top Onyx de 10000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="debardeur blanc.jpg" alt="Produit 2">
+        <h3>debardeur blanc Onyx</h3>
+        <p class="price">3 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un debardeur Onyx blanc de 3000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="ceinture.jpg" alt="Produit 3">
+        <h3>ceinture</h3>
+        <p class="price">2 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une ceinture Onyx de 2000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="art vision.jpg" alt="Produit 1">
+        <h3>t-shirt blancOnyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt blancOnyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="chausure.jpg" alt="Produit 2">
+        <h3>chausure Onyx</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chaussure Onyx de 15000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="unie blanc.jpg" alt="Produit 3">
+        <h3>t-shirt couleure unique blanc</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="%https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt couleure unique blancOnyx de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="unie noir.jpg" alt="Produit 1">
+        <h3>t-shirt couleure unique noir</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt couleure unique noir de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="TEO.jpg" alt="Produit 2">
+        <h3> crop top noir Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un crop top noir Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="bague.jpg" alt="Produit 3">
+        <h3>bague Onyx</h3>
+        <p class="price">2 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une bague Onyx de 20000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="Bonnet en tricot avec logo brodé Creeker.jpg" alt="Produit 1">
+        <h3>bornet Onyx</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour%20je%20veux%20acheter%20le%20t-shirt%20weedi%20à%2010000%20FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="casquette.jpg" alt="Produit 2">
+        <h3>casquette Onyx</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une casquette Onyx de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="debardeur.jpg" alt="Produit 3">
+        <h3>debardeur blanc Onyx</h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un debardeur blanc Onyx de 4000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="pull.jpg" alt="Produit 1">
+        <h3>pull Onyx</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un pull Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="chaussette.jpg" alt="Produit 2">
+        <h3> chausette Onyx</h3>
+        <p class="price">1 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chaussette Onyx de 1000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="lunette.jpg" alt="Produit 3">
+        <h3>lunette Onyx</h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter des lunette Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="image 1.jpg" alt="Produit 3">
+        <h3>art vision </h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site " class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="short1.jpg" alt="Produit 3">
+        <h3>short Onyx </h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une t-short Onyx de 4000 FCFA" class="btn">
+Acheter
+</a>
+    </div><div class="product-card">
+        <img src="E- commerce.jpg" alt="Produit 3">
+        <h3>illustraction </h3>
+        <p class="price"> 30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site" class="btn">
+acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="acheter site web.jpg" alt="design">
+        <h3>site web</h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="marchandise.jpg" alt="design">
+        <h3>Onyx fashion</h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="web site.jpg" alt="design">
+        <h3>web site </h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+illustration
+</a>
+    </div>
+    <div class="product-card">
+        <img src="web net.jpg" alt="design">
+        <h3> site e-commerce </h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="weedi.jpg" alt="design">
+        <h3>t-shirt blanc Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="manche long blanc.jpg" alt="Produit 2">
+        <h3> chemise Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chemise Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="crop blanc.jpg" alt="Produit 3">
+        <h3>t-shirt manche long blanc Onyx</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une t-shirtOnyx de 10000 FCFAA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="crop noir.jpg" alt="Produit 3">
+        <h3>t-shirt manche long noir </h3>
+        <p class="price">15 000 FCFA</p>Onyx
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une t-shirt Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="t-shirt noir 1.jpg" alt=" t-shirt">
+        <h3>t-shirt noir Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter le t-shirt Onyx de 10000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="accesoire 1.jpg" alt="Produit 2">
+        <h3>accessoire</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter des accessoireOnyx 25000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="Stars Ring.jpg" alt="Produit 3">
+        <h3>bague Onyx</h3>
+        <p class="price">2 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une bague Onyx de 2000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="t-shirt noir.jpg" alt="Produit 1">
+        <h3>t-shirt noir Onyx </h3>
+        <p class="price">10 0O00 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter le t-shirt Onyx de 10000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="chaine.jpg" alt="Produit 2">
+        <h3>chaine Onyx</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chaineOnyx de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">        
+        <img src="weedi t-shirt noir.jpg" alt="Produit 3">
+        <h3>t-shirt Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="crop top weedi.jpg"Produit 1">
+        <h3>crop top Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un crop top Onyx de 10000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="debardeur blanc.jpg" alt="Produit 2">
+        <h3>debardeur blanc Onyx</h3>
+        <p class="price">3 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un debardeur Onyx blanc de 3000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="ceinture.jpg" alt="Produit 3">
+        <h3>ceinture</h3>
+        <p class="price">2 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une ceinture Onyx de 2000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="art vision.jpg" alt="Produit 1">
+        <h3>t-shirt blancOnyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt blancOnyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="chausure.jpg" alt="Produit 2">
+        <h3>chausure Onyx</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chaussure Onyx de 15000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="unie blanc.jpg" alt="Produit 3">
+        <h3>t-shirt couleure unique blanc</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="%https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt couleure unique blancOnyx de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="unie noir.jpg" alt="Produit 1">
+        <h3>t-shirt couleure unique noir</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt couleure unique noir de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="TEO.jpg" alt="Produit 2">
+        <h3> crop top noir Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un crop top noir Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="bague.jpg" alt="Produit 3">
+        <h3>bague Onyx</h3>
+        <p class="price">2 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une bague Onyx de 20000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="Bonnet en tricot avec logo brodé Creeker.jpg" alt="Produit 1">
+        <h3>bornet Onyx</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour%20je%20veux%20acheter%20le%20t-shirt%20weedi%20à%2010000%20FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="casquette.jpg" alt="Produit 2">
+        <h3>casquette Onyx</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une casquette Onyx de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="debardeur.jpg" alt="Produit 3">
+        <h3>debardeur blanc Onyx</h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un debardeur blanc Onyx de 4000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="pull.jpg" alt="Produit 1">
+        <h3>pull Onyx</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un pull Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="chaussette.jpg" alt="Produit 2">
+        <h3> chausette Onyx</h3>
+        <p class="price">1 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chaussette Onyx de 1000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="lunette.jpg" alt="Produit 3">
+        <h3>lunette Onyx</h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter des lunette Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="E- commerce.jpg" alt="Produit 3">
+        <h3> e-commerce </h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site " class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="short1.jpg" alt="Produit 3">
+        <h3>short Onyx </h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une t-short Onyx de 4000 FCFA" class="btn">
+Acheter
+</a>
+    </div><div class="product-card">
+        <img src="E- commerce.jpg" alt="Produit 3">
+        <h3>illustraction </h3>
+        <p class="price"> 30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site" class="btn">
+acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="acheter site web.jpg" alt="design">
+        <h3>site web</h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="marchandise.jpg" alt="design">
+        <h3>Onyx fashion</h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="web site.jpg" alt="design">
+        <h3>web site </h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+illustration
+</a>
+    </div>
+    <div class="product-card">
+        <img src="web net.jpg" alt="design">
+        <h3> site e-commerce </h3>
+        <p class="price">30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site web" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="weedi.jpg" alt="design">
+        <h3>t-shirt blanc Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="manche long blanc.jpg" alt="Produit 2">
+        <h3> chemise Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chemise Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="crop blanc.jpg" alt="Produit 3">
+        <h3>t-shirt manche long blanc Onyx</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une t-shirtOnyx de 10000 FCFAA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="crop noir.jpg" alt="Produit 3">
+        <h3>t-shirt manche long noir </h3>
+        <p class="price">15 000 FCFA</p>Onyx
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une t-shirt Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="t-shirt noir 1.jpg" alt=" t-shirt">
+        <h3>t-shirt noir Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter le t-shirt Onyx de 10000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="accesoire 1.jpg" alt="Produit 2">
+        <h3>accessoire</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter des accessoireOnyx 25000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="Stars Ring.jpg" alt="Produit 3">
+        <h3>bague Onyx</h3>
+        <p class="price">2 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une bague Onyx de 2000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="t-shirt noir.jpg" alt="Produit 1">
+        <h3>t-shirt noir Onyx </h3>
+        <p class="price">10 0O00 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter le t-shirt Onyx de 10000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="chaine.jpg" alt="Produit 2">
+        <h3>chaine Onyx</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chaineOnyx de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">        
+        <img src="weedi t-shirt noir.jpg" alt="Produit 3">
+        <h3>t-shirt Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="crop top weedi.jpg"Produit 1">
+        <h3>crop top Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un crop top Onyx de 10000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="debardeur blanc.jpg" alt="Produit 2">
+        <h3>debardeur blanc Onyx</h3>
+        <p class="price">3 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un debardeur Onyx blanc de 3000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="ceinture.jpg" alt="Produit 3">
+        <h3>ceinture</h3>
+        <p class="price">2 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une ceinture Onyx de 2000FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="art vision.jpg" alt="Produit 1">
+        <h3>t-shirt blancOnyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt blancOnyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="chausure.jpg" alt="Produit 2">
+        <h3>chausure Onyx</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chaussure Onyx de 15000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="unie blanc.jpg" alt="Produit 3">
+        <h3>t-shirt couleure unique blanc</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="%https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt couleure unique blancOnyx de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="unie noir.jpg" alt="Produit 1">
+        <h3>t-shirt couleure unique noir</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un t-shirt couleure unique noir de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="TEO.jpg" alt="Produit 2">
+        <h3> crop top noir Onyx</h3>
+        <p class="price">10 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un crop top noir Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="bague.jpg" alt="Produit 3">
+        <h3>bague Onyx</h3>
+        <p class="price">2 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une bague Onyx de 20000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="Bonnet en tricot avec logo brodé Creeker.jpg" alt="Produit 1">
+        <h3>bornet Onyx</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour%20je%20veux%20acheter%20le%20t-shirt%20weedi%20à%2010000%20FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="casquette.jpg" alt="Produit 2">
+        <h3>casquette Onyx</h3>
+        <p class="price">5 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une casquette Onyx de 5000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="debardeur.jpg" alt="Produit 3">
+        <h3>debardeur blanc Onyx</h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un debardeur blanc Onyx de 4000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="pull.jpg" alt="Produit 1">
+        <h3>pull Onyx</h3>
+        <p class="price">15 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un pull Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="chaussette.jpg" alt="Produit 2">
+        <h3> chausette Onyx</h3>
+        <p class="price">1 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une chaussette Onyx de 1000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+
+    <div class="product-card">
+        <img src="lunette.jpg" alt="Produit 3">
+        <h3>lunette Onyx</h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter des lunette Onyx de 10000 FCFA" class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="image 1.jpg" alt="Produit 3">
+        <h3>art vision </h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site " class="btn">
+Acheter
+</a>
+    </div>
+    <div class="product-card">
+        <img src="short1.jpg" alt="Produit 3">
+        <h3>short Onyx </h3>
+        <p class="price">4 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter une t-short Onyx de 4000 FCFA" class="btn">
+Acheter
+</a>
+    </div><div class="product-card">
+        <img src="E- commerce.jpg" alt="Produit 3">
+        <h3>e-commerce</h3>
+        <p class="price"> 30 000 FCFA</p>
+        <a href="https://wa.me/2250787523234?text=Bonjour je veux acheter un site" class="btn">
+acheter
+</a>
+    </div>
+
+
+
+
+</section>
+
+<footer>
+    <p>&copy; 2026 ONYX FASHION - Tous droits réservés à DORE MATHO JOSEPH</p>
+</footer>
+
+</body>
+</html>
